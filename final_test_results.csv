@@ -1,0 +1,9 @@
+Metric,Value,Description
+Accuracy,0.7871,Overall proportion of correct predictions
+Precision (Churn=1),0.6386,"Of predicted churn cases, proportion actually churned"
+Recall (Churn=1),0.4591,"Of actual churn cases, proportion correctly identified"
+F1-score (Churn=1),0.5342,Harmonic mean of churn precision and recall
+True Negative (TN),703.0,Actual No Churn predicted as No Churn
+False Positive (FP),73.0,Actual No Churn predicted as Churn
+False Negative (FN),152.0,Actual Churn predicted as No Churn
+True Positive (TP),129.0,Actual Churn predicted as Churn

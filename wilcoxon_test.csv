@@ -1,0 +1,11 @@
+Algorithm_1,Algorithm_2,Wilcoxon_W,Raw_p_value,Holm_adjusted_p_value,Significant_at_0.05
+CDO,ESO,2,0.1875,1.0,No
+CDO,EVO,3,0.3125,1.0,No
+CDO,FLA,3,0.3125,1.0,No
+CDO,RIME,3,0.3125,1.0,No
+ESO,EVO,6,0.8125,1.0,No
+ESO,FLA,3,0.3125,1.0,No
+ESO,RIME,2,0.1875,1.0,No
+EVO,FLA,2,0.1875,1.0,No
+EVO,RIME,0,0.0625,0.625,No
+FLA,RIME,0,0.0625,0.625,No
